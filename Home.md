@@ -1,9 +1,12 @@
 # 常用的Python函数
 ##Python split()
-### Python split()通过指定分隔符对字符串进行切片，如果参数num 有指定值，则仅分隔 num 个子字符串。
+### 描述：
+Python split()通过指定分隔符对字符串进行切片，如果参数num 有指定值，则仅分隔 num 个子字符串。
 `str.split(str="", num=string.count(str)).` 
-### 参数：str -- 分隔符，默认为空格。num -- 分割次数。
-### 返回值：分割后的字符串列表。
+### 参数：
+str -- 分隔符，默认为空格。num -- 分割次数。
+### 返回值：
+分割后的字符串列表。
 ### 实例
 `#!/usr/bin/python`
 
@@ -18,10 +21,13 @@
 `['Line1-abcdef', '\nLine2-abc \nLine4-abcd']`
 
 ## Python strip()
-### Python strip() 方法用于移除字符串头尾指定的字符（默认为空格）。
+###描述： 
+Python strip() 方法用于移除字符串头尾指定的字符（默认为空格）。
 `str.strip([chars]);`
-### 参数：chars -- 移除字符串头尾指定的字符。
-### 返回值：移除字符串头尾指定的字符生成的新字符串。
+### 参数：
+chars -- 移除字符串头尾指定的字符。
+### 返回值：
+移除字符串头尾指定的字符生成的新字符串。
 ### 实例
 `#!/usr/bin/python`
 
