@@ -1,4 +1,3 @@
-# 常用的Python函数
 ##Python split()
 ### 描述：
 Python split()通过指定分隔符对字符串进行切片，如果参数num 有指定值，则仅分隔 num 个子字符串。
